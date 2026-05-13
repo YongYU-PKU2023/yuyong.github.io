@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="个人学术主页，展示研究方向、教育经历、论文发表、奖项荣誉、学术服务与联系方式。"
+    />
+    <title>个人学术主页 | Academic Homepage</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <nav class="nav-shell" aria-label="Primary navigation">
+        <a class="brand" href="#top" aria-label="Back to top">
+          <span class="brand-mark">YN</span>
+          <span class="brand-text">Your Name</span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu">
+          <span></span>
+          <span></span>
+        </button>
+        <div class="nav-links" id="site-menu">
+          <a href="#about">About</a>
+          <a href="#publications">Publications</a>
+          <a href="#education">Education</a>
+          <a href="#awards">Awards</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero-section">
+        <div class="hero-grid page-shell">
+          <div class="hero-copy">
+            <p class="eyebrow">Academic Homepage</p>
+            <h1>Your Name</h1>
+            <p class="subtitle">Ph.D. Student / Researcher in Your Field</p>
+            <p class="intro">
+              I work on trustworthy machine learning, multimodal reasoning, and efficient AI systems.
+              This homepage is designed for GitHub Pages and can be customized with your publications,
+              teaching, service, and research updates.
+            </p>
+            <div class="hero-actions" id="hero-actions"></div>
+          </div>
+
+          <aside class="profile-card" aria-label="Profile summary">
+            <div class="photo-frame">
+              <img src="assets/profile-placeholder.svg" alt="Profile photo" />
+            </div>
+            <div class="profile-meta">
+              <h2>Your Name</h2>
+              <p>Department / Lab / University</p>
+              <p>City, Country</p>
+            </div>
+            <div class="contact-grid" id="contact-grid"></div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section-band" id="about">
+        <div class="page-shell two-column">
+          <div>
+            <p class="section-kicker">Overview</p>
+            <h2>About</h2>
+          </div>
+          <div class="rich-text">
+            <p>
+              I am a researcher working at the intersection of artificial intelligence, data-centric
+              systems, and human-centered computing. My research focuses on building reliable methods
+              that are useful in real-world scientific and industrial settings.
+            </p>
+            <p>
+              Before joining my current program, I received training in computer science and engineering.
+              I am interested in collaborations around foundation models, trustworthy evaluation,
+              scientific discovery, and open-source research infrastructure.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-band soft-band" id="news">
+        <div class="page-shell">
+          <div class="section-heading">
+            <p class="section-kicker">Updates</p>
+            <h2>News</h2>
+          </div>
+          <div class="timeline-list" id="news-list"></div>
+        </div>
+      </section>
+
+      <section class="section-band" id="research">
+        <div class="page-shell">
+          <div class="section-heading">
+            <p class="section-kicker">Focus</p>
+            <h2>Research Interests</h2>
+          </div>
+          <div class="interest-grid" id="interest-grid"></div>
+        </div>
+      </section>
+
+      <section class="section-band publication-band" id="publications">
+        <div class="page-shell">
+          <div class="section-heading split-heading">
+            <div>
+              <p class="section-kicker">Selected Work</p>
+              <h2>Publications</h2>
+            </div>
+            <div class="publication-tabs" role="tablist" aria-label="Publication categories">
+              <button type="button" class="tab-button active" data-filter="all">All</button>
+              <button type="button" class="tab-button" data-filter="conference">Conference</button>
+              <button type="button" class="tab-button" data-filter="journal">Journal</button>
+            </div>
+          </div>
+
+          <div class="publication-columns">
+            <div>
+              <h3>Conference Papers</h3>
+              <div class="publication-grid" id="conference-publications"></div>
+            </div>
+            <div>
+              <h3>Journal Articles</h3>
+              <div class="publication-grid" id="journal-publications"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-band soft-band" id="education">
+        <div class="page-shell">
+          <div class="section-heading">
+            <p class="section-kicker">Background</p>
+            <h2>Education</h2>
+          </div>
+          <div class="timeline-list" id="education-list"></div>
+        </div>
+      </section>
+
+      <section class="section-band" id="awards">
+        <div class="page-shell">
+          <div class="section-heading">
+            <p class="section-kicker">Recognition</p>
+            <h2>Awards & Honors</h2>
+          </div>
+          <div class="award-grid" id="award-grid"></div>
+        </div>
+      </section>
+
+      <section class="section-band soft-band" id="academic-service">
+        <div class="page-shell three-column">
+          <div>
+            <p class="section-kicker">Academic</p>
+            <h2>Service</h2>
+            <ul class="compact-list" id="service-list"></ul>
+          </div>
+          <div>
+            <p class="section-kicker">Teaching</p>
+            <h2>Teaching</h2>
+            <ul class="compact-list" id="teaching-list"></ul>
+          </div>
+          <div>
+            <p class="section-kicker">Resources</p>
+            <h2>Links</h2>
+            <ul class="compact-list" id="resource-list"></ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-band contact-band" id="contact">
+        <div class="page-shell contact-panel">
+          <div>
+            <p class="section-kicker">Get in Touch</p>
+            <h2>Contact</h2>
+            <p>
+              I am open to research discussions, academic collaborations, and student mentoring.
+              Please reach out by email or through one of the listed academic profiles.
+            </p>
+          </div>
+          <div class="contact-actions" id="footer-contact-actions"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="page-shell footer-inner">
+        <p>© <span id="year"></span> Your Name. Academic Homepage.</p>
+        <a href="#top">Back to top</a>
+      </div>
+    </footer>
+
+    <div class="modal-backdrop" id="publication-modal" aria-hidden="true">
+      <article class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button class="modal-close" type="button" aria-label="Close publication details">×</button>
+        <p class="modal-venue" id="modal-venue"></p>
+        <h2 id="modal-title"></h2>
+        <p class="modal-authors" id="modal-authors"></p>
+        <p class="modal-summary" id="modal-summary"></p>
+        <div class="tag-row" id="modal-tags"></div>
+        <div class="modal-links" id="modal-links"></div>
+      </article>
+    </div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
